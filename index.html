@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,10 @@
 <title>Margaret Thompson Portfolio</title>
 
 <style>
+
+html{
+    scroll-behavior:smooth;
+}
 
 body{
     margin:0;
@@ -38,6 +43,7 @@ nav{
     padding:15px;
     position:sticky;
     top:0;
+    z-index:100;
 }
 
 nav a{
@@ -86,6 +92,8 @@ h2{
     text-decoration:none;
     font-weight:bold;
     display:inline-block;
+    border:none;
+    cursor:pointer;
     transition:.3s;
 }
 
@@ -100,26 +108,35 @@ footer{
     padding:30px;
     margin-top:50px;
 }
+
 </style>
+
 </head>
 
 <body>
 
 <header>
-    <h1>Margaret Thompson</h1>
-    <h3>Marketing & Business Analytics Student | Baylor University</h3>
+
+<h1>Margaret Thompson</h1>
+
+<h3>Marketing & Business Analytics Student</h3>
+
+<p>
+Baylor University • Future Business Professional • Data Analytics Enthusiast
+</p>
+
+<br>
+
+<a href="#about" class="button">
+Explore My Portfolio
+</a>
+
 </header>
-    <img src="headshot.jpg"
-width="220"
-style="
-border-radius:50%;
-border:6px solid white;
-margin-bottom:20px;
-">
 
 <nav>
     <a href="#about">About</a>
     <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
     <a href="#skills">Skills</a>
     <a href="#leadership">Leadership</a>
@@ -129,6 +146,7 @@ margin-bottom:20px;
 <section id="about">
 
 <div class="card">
+
 <h2>About Me</h2>
 
 <p>
@@ -142,25 +160,20 @@ Hello! My name is Margaret Thompson, and I am a student at Baylor University pur
 <section id="education">
 
 <div class="card">
+
 <h2>Education</h2>
 
 <h3>Baylor University</h3>
 
-<p>
-Bachelor of Business Administration
-</p>
+<p>Bachelor of Business Administration</p>
 
-<p>
-Majors: Marketing and Business Analytics
-</p>
+<p>Majors: Marketing and Business Analytics</p>
 
-<p>
-Expected Graduation: Dec 2028
-</p>
+<p>Expected Graduation: December 2028</p>
 
 </div>
 
-</section>    
+</section>
 
 <section id="projects">
 
@@ -171,18 +184,14 @@ Expected Graduation: Dec 2028
 <h3>COIL Project with Durban University of Technology (South Africa)</h3>
 
 <p>
-Participated in a Collaborative Online International Learning (COIL) project
-with students from Durban University of Technology (DUT) in South Africa.
-Worked with an international team to exchange ideas, collaborate on assignments,
-and gain a broader understanding of global business perspectives and cross-cultural
-communication.
+Participated in a Collaborative Online International Learning (COIL) project with students from Durban University of Technology in South Africa. Worked with an international team to collaborate on assignments, exchange perspectives, and develop a broader understanding of global business practices.
 </p>
 
 <ul>
-    <li>Collaborated with students from another country in a virtual learning environment.</li>
-    <li>Developed cross-cultural communication and teamwork skills.</li>
-    <li>Applied business and analytical thinking to solve project-related challenges.</li>
-    <li>Gained insight into international business practices and global perspectives.</li>
+<li>Collaborated with international students in a virtual learning environment.</li>
+<li>Strengthened cross-cultural communication skills.</li>
+<li>Applied business and analytical thinking to team challenges.</li>
+<li>Gained insight into international business practices.</li>
 </ul>
 
 </div>
@@ -192,15 +201,13 @@ communication.
 <h3>AI Model Evaluation Project</h3>
 
 <p>
-Evaluated multiple artificial intelligence models based on reasoning,
-accuracy, usability, and effectiveness in solving business and information
-systems problems.
+Evaluated multiple artificial intelligence models based on logical reasoning, response quality, accuracy, and effectiveness for business and information systems applications.
 </p>
 
 <ul>
-    <li>Compared AI-generated responses.</li>
-    <li>Analyzed strengths and weaknesses of different models.</li>
-    <li>Applied critical thinking and information systems concepts.</li>
+<li>Compared AI-generated responses.</li>
+<li>Analyzed strengths and weaknesses of different models.</li>
+<li>Applied information systems concepts and critical thinking.</li>
 </ul>
 
 </div>
@@ -210,14 +217,13 @@ systems problems.
 <h3>Personal Portfolio Website</h3>
 
 <p>
-Designed and developed a professional portfolio website using HTML,
-CSS, JavaScript, GitHub, and GitHub Pages.
+Designed and developed a professional portfolio website using HTML, CSS, JavaScript, GitHub, and GitHub Pages.
 </p>
 
 <ul>
-    <li>Created a responsive website accessible on desktop and mobile devices.</li>
-    <li>Implemented navigation, styling, and downloadable resume features.</li>
-    <li>Used AI tools to assist with development and troubleshooting.</li>
+<li>Created a responsive website for desktop and mobile devices.</li>
+<li>Implemented navigation, styling, and downloadable resume features.</li>
+<li>Used AI tools to assist with development and troubleshooting.</li>
 </ul>
 
 </div>
@@ -232,9 +238,7 @@ CSS, JavaScript, GitHub, and GitHub Pages.
 
 <h3>Chick-fil-A</h3>
 
-<p>
-Front of House Employee | May 2022 – October 2024
-</p>
+<p>Front of House Employee | May 2022 – October 2024</p>
 
 <ul>
 <li>Delivered exceptional customer service in a fast-paced environment.</li>
@@ -249,9 +253,7 @@ Front of House Employee | May 2022 – October 2024
 
 <h3>Dolce Niente Restaurant</h3>
 
-<p>
-Hostess | November 2024 – August 2025
-</p>
+<p>Hostess | November 2024 – August 2025</p>
 
 <ul>
 <li>Managed restaurant seating and customer flow.</li>
@@ -274,11 +276,11 @@ Hostess | November 2024 – August 2025
 <li>Microsoft Excel Certified</li>
 <li>Customer Service</li>
 <li>Business Analytics</li>
+<li>Data Analysis</li>
 <li>Team Leadership</li>
 <li>Communication</li>
 <li>Problem Solving</li>
 <li>Time Management</li>
-<li>Data Analysis</li>
 </ul>
 
 </div>
@@ -292,11 +294,31 @@ Hostess | November 2024 – August 2025
 <h2>Leadership & Involvement</h2>
 
 <ul>
-<li>Alpha Lambda Delta Honor Society</li>
-<li>Women in Business - Social Committee Board</li>
-<li>National Charity League: Secretary, VP Leadership, Hospitality Chair</li>
-<li>Recipient of two consecutive Modelette Awards</li>
+<li>Alpha Lambda Delta Honor Society Member</li>
+<li>Women in Business Social Committee Board Member</li>
+<li>National Charity League Secretary</li>
+<li>National Charity League Vice President of Leadership</li>
+<li>National Charity League Hospitality Chair</li>
+<li>Recipient of Two Consecutive Modelette Awards</li>
 </ul>
+
+</div>
+
+</section>
+
+<section id="quote-generator">
+
+<div class="card">
+
+<h2>Career Inspiration</h2>
+
+<p id="quote">
+Click the button below for a professional quote.
+</p>
+
+<button class="button" onclick="generateQuote()">
+Generate Quote
+</button>
 
 </div>
 
@@ -307,7 +329,9 @@ Hostess | November 2024 – August 2025
 <div class="card">
 
 <h2>Contact Information</h2>
-<p>Phone: (346)459-0229</p>
+
+<p>Phone: (346) 459-0229</p>
+
 <p>Email: maggie_thompson3@baylor.edu</p>
 
 <p>
@@ -317,17 +341,51 @@ View My Profile
 </a>
 </p>
 
-<p>
-<a
-    class="button"
-    href="Final.resume.pdf"
-    download="Margaret-Thompson-Resume.pdf"
-    aria-label="Download Margaret Thompson's resume as a PDF"
->
-    Download Resume
+<br>
+
+<a class="button"
+href="Final.resume.pdf"
+download="Margaret-Thompson-Resume.pdf">
+Download Resume
 </a>
-</p>
 
 </div>
 
 </section>
+
+<footer>
+
+<p>© 2026 Margaret Thompson</p>
+
+</footer>
+
+<script>
+
+function generateQuote(){
+
+const quotes = [
+
+"Success is built one step at a time.",
+
+"Great leaders create opportunities for others.",
+
+"Business decisions are strongest when supported by data.",
+
+"Learning never stops.",
+
+"Teamwork turns ideas into results."
+
+];
+
+let randomQuote =
+quotes[Math.floor(Math.random() * quotes.length)];
+
+document.getElementById("quote").innerHTML =
+randomQuote;
+
+}
+
+</script>
+
+</body>
+</html>
